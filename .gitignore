@@ -1,0 +1,1 @@
+-e "CMakeLists.txt.user\nbuild/\n*.o\n*.a\n*.so" 

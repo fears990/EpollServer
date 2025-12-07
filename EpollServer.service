@@ -1,0 +1,13 @@
+[Unit]
+Description=Glushakov Alexey ServerEpoll
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=notify
+ExecStart=/usr/local/bin/EpollServer
+Restart=on-abnormal
+
+[Install]
+WantedBy=multi-user.target
+Alias=glushakov-epoll.service
