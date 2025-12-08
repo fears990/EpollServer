@@ -1,2 +1,5 @@
--e "CMakeLists.txt.user\nbuild/\n*.o\n*.a\n*.so" 
-"CMakeLists.txt.user" 
+CMakeLists.txt.user
+build/
+*.o
+*.a
+*.so
